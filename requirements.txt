@@ -1,0 +1,9 @@
+opencv-python>=4.8,<4.12
+# 0.10.21 is the last release that ships the legacy `mediapipe.solutions.pose` API.
+mediapipe>=0.10.9,<=0.10.21
+numpy>=1.24,<2.0
+matplotlib>=3.7,<4.0
+# Web demo (app.py). pandas<3 is needed because pandas 3 requires numpy>=2,
+# which mediapipe 0.10.21 does not support.
+gradio>=5.0,<6.0
+pandas<3.0
